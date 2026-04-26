@@ -12,6 +12,8 @@ def main():
     n, m = 12, 15
     a = np.random.randint(-100, 101, size=(n, m))
     print(f"Платёжная матрица A размером {n}x{m} сгенерирована.")
+    print("\nПлатёжная матрица A:")
+    print(a)
 
     NUM_ITER = 5000
 

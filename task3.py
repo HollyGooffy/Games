@@ -61,6 +61,14 @@ def main():
         },
     }
 
+    print("\nСтруктура дерева решений:")
+    for strategy, envs in tree.items():
+        print(f"\n{strategy}:")
+        for env, (p_env, outcomes) in envs.items():
+            print(f"  {env} (p={p_env}):")
+            for result, (p_res, payoff) in outcomes.items():
+                print(f"    {result}: p={p_res}, выплата={payoff}")
+
     print(f"\n{'Стратегия':<20} {'EMV':>10} {'σ (риск)':>12} {'EMV/σ':>10}")
     print("-" * 55)
 
